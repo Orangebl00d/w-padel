@@ -210,13 +210,16 @@ h2{line-height:1.04;font-style:normal;letter-spacing:-.015em}
 .why-intro h2{max-width:11ch}
 .why-intro h2 em{color:var(--blue)}
 .why-intro>p{max-width:29ch;font-size:clamp(19px,1.55vw,27px);line-height:1.38;letter-spacing:-.025em}
+.why-intro>p.why-detail{margin-top:1em;font-size:clamp(16px,1.14vw,20px);line-height:1.45;letter-spacing:0;color:#303b52}
+.why-intro a{font-weight:650;text-decoration-thickness:1px;white-space:nowrap}
+.why-intro a:hover{color:var(--blue)}
 .why-calendar{display:inline-flex;align-items:center;gap:.55em;min-height:44px;color:var(--blue);font-weight:700;font-size:clamp(16px,1.15vw,20px);text-decoration:underline;text-underline-offset:4px;margin-top:1.4em}
 .why-calendar:hover{color:var(--ink)}
 .why-calendar svg{width:1.1em;height:1.1em}
 .why-intro small{margin-top:.45em}
 .why-plan{color:var(--blue);margin:0 0 14px}
 .why-list{list-style:none;padding:0;margin:0;border-top:1px solid #9caac9}
-.why-list li{display:grid;grid-template-columns:23px minmax(0,1fr);gap:14px;padding:clamp(17px,1.55vw,26px) 0;border-bottom:1px solid #9caac9}
+.why-list li{display:grid;grid-template-columns:23px minmax(0,1fr);gap:14px;padding:clamp(15px,1.25vw,22px) 0;border-bottom:1px solid #9caac9}
 .why-list li>svg{width:23px;height:15px;color:var(--blue);margin-top:.3em}
 .why-list h3{font-size:clamp(19px,1.45vw,25px);line-height:1.22;text-wrap:balance}
 .why-list p{font-size:clamp(16px,1.14vw,20px);line-height:1.45;color:#303b52;margin-top:.35em;max-width:52ch;text-wrap:pretty}
@@ -226,7 +229,7 @@ h2{line-height:1.04;font-style:normal;letter-spacing:-.015em}
  .why-intro h2{max-width:none}
  .why-intro>p{max-width:32ch}
  .why-calendar{margin-top:1em}
- .why-list li{padding:16px 0}
+ .why-list li{padding:14px 0}
 }
 .board,.scorer{border-radius:4px;box-shadow:6px 6px 0 #1b45ed}
 .board{background:#0a101d}
