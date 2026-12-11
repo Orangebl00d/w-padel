@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="588" viewBox="0 0 300 588" role="img" aria-labelledby="title desc">
+  <title id="title">Saturday Six group chat</title>
+  <desc id="desc">Maya asks how the tiebreak went. Leo replies that they won 10–8. A teammate replies “BIG W” with a fire emoji.</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" y1=".05" x2=".93" y2=".6">
+      <stop stop-color="#fff"/><stop offset=".08" stop-color="#90989f"/><stop offset=".24" stop-color="#535b65"/>
+      <stop offset=".51" stop-color="#f1f4f6"/><stop offset=".69" stop-color="#444b55"/><stop offset=".9" stop-color="#77818b"/><stop offset="1" stop-color="#ccd5dc"/>
+    </linearGradient>
+    <linearGradient id="polish" x2="0" y2="1">
+      <stop stop-color="#edf4ff"/><stop offset=".075" stop-color="#727784"/><stop offset=".12" stop-color="#1a1f2b"/>
+      <stop offset=".4" stop-color="#566174"/><stop offset=".71" stop-color="#172133"/><stop offset="1" stop-color="#656e79"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".05" y1="0" x2=".8" y2=".74">
+      <stop stop-color="#2b303a"/><stop offset=".34" stop-color="#111419"/><stop offset=".68" stop-color="#08090c"/><stop offset="1" stop-color="#090a0d"/>
+    </linearGradient>
+    <linearGradient id="send" x2="0" y2="1">
+      <stop stop-color="#2798ff"/><stop offset="1" stop-color="#0679f9"/>
+    </linearGradient>
+    <linearGradient id="avatar" x2=".5" y2="1">
+      <stop stop-color="#c592ff"/><stop offset="1" stop-color="#7042ae"/>
+    </linearGradient>
+    <linearGradient id="avatar2" x2=".5" y2="1">
+      <stop stop-color="#4acfde"/><stop offset="1" stop-color="#096980"/>
+    </linearGradient>
+    <radialGradient id="lens">
+      <stop stop-color="#2d4163"/><stop offset=".55" stop-color="#141c2a"/><stop offset="1" stop-color="#020304"/>
+    </radialGradient>
+    <clipPath id="screen"><rect x="14" y="11" width="272" height="566" rx="37"/></clipPath>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;fill:#fff}
+      .secondary{fill:#b2b3bd;font-weight:500;font-size:14px}
+      .bubble{fill:#303036}
+      .message{font-size:21px;font-weight:500;letter-spacing:-.5px}
+    </style>
+  </defs>
+  <!-- Side buttons and polished rim -->
+  <g fill="url(#polish)" stroke="#afbac8" stroke-width=".7">
+    <rect x="1.5" y="104" width="6" height="24" rx="2"/>
+    <rect x="1.5" y="152" width="6" height="44" rx="2"/>
+    <rect x="1.5" y="211" width="6" height="44" rx="2"/>
+    <rect x="293" y="167" width="5.5" height="66" rx="2"/>
+  </g>
+  <rect x="4" y="1" width="292" height="586" rx="47" fill="url(#polish)" stroke="#8794a3"/>
+  <rect x="5.4" y="2.4" width="289.2" height="583.2" rx="45.6" fill="#030407" stroke="url(#steel)" stroke-width="2.8"/>
+  <g clip-path="url(#screen)">
+    <rect x="14" y="11" width="272" height="566" fill="url(#glass)"/>
+    <path d="M14 11H286V132H14Z" fill="#fff" opacity=".044"/>
+    <path d="M14 132H286" stroke="#41434d" stroke-width=".8"/>
+    <!-- Status area -->
+    <text x="42" y="38" font-size="14.5" font-weight="650">9:41</text>
+    <rect x="110" y="19" width="80" height="23" rx="12" fill="#010103"/>
+    <circle cx="177" cy="30.5" r="5.6" fill="url(#lens)"/>
+    <g fill="#fff">
+      <path d="M201 38v-4h3v4zm4.5 0v-6h3v6zm4.5 0v-8h3v8zm4.5 0V27h3v11z"/>
+      <path d="M220 30q8-7 16 0l-2 2q-6-5-12 0zm3 3q5-4 10 0l-2 2q-3-2.5-6 0zm3.5 3q2-1.7 4 0l-2 2.5Z"/>
+      <rect x="240" y="28" width="21" height="10" rx="2.6" fill="none" stroke="#ccc"/>
+      <rect x="242" y="30" width="17" height="6" rx="1.4"/>
+      <path d="M263 31v4q3.6-2 0-4"/>
+    </g>
+    <!-- Chat header -->
+    <g fill="none" stroke="#409cff" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m43 67-9 9 9 9" stroke-width="3.2"/>
+      <rect x="239" y="69" width="17" height="14" rx="4" stroke-width="2"/>
+      <path d="m256 74 7-4v12l-7-4Z" stroke-width="2"/>
+    </g>
+    <circle cx="150" cy="75" r="23" fill="#d6ff29"/>
+    <path d="M1 3H20L24 32L38 3H54L58 32L71 3H90L63 53H45L41 26L28 53H10Z" transform="translate(134 65) scale(.36)" fill="#080b12"/>
+    <text x="148" y="119" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="-.4">Saturday Six</text>
+    <path d="m205 109 4 4-4 4" stroke="#adaeb6" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Illustrative conversation -->
+    <text x="150" y="157" text-anchor="middle" class="secondary">Today 9:40 AM</text>
+    <text class="secondary" x="72" y="184">Maya</text>
+    <circle cx="40" cy="217" r="15" fill="url(#avatar)"/>
+    <text x="40" y="222" text-anchor="middle" font-size="15" font-weight="600">M</text>
+    <g class="bubble">
+      <rect x="61" y="190" width="162" height="43" rx="20"/>
+      <path d="M62 210Q64 228 57 233Q70 233 79 223Z"/>
+    </g>
+    <text x="75" y="218" class="message">Tiebreak?? 👀</text>
+    <text class="secondary" x="72" y="257">Leo</text>
+    <circle cx="40" cy="290" r="15" fill="url(#avatar2)"/>
+    <text x="40" y="295" text-anchor="middle" font-size="15" font-weight="600">L</text>
+    <g class="bubble">
+      <rect x="61" y="263" width="173" height="43" rx="20"/>
+      <path d="M62 283Q64 301 57 306Q70 306 79 296Z"/>
+    </g>
+    <text x="75" y="291" class="message">We won 10–8!!</text>
+    <g fill="url(#send)">
+      <rect x="125" y="332" width="146" height="57" rx="26"/>
+      <path d="M270 359Q268 382 276 389Q262 389 250 378Z"/>
+    </g>
+    <text x="198" y="369" font-size="27" font-weight="750" letter-spacing="-.7" text-anchor="middle">BIG W 🔥</text>
+    <g fill="#35363d" stroke="#090a0d" stroke-width="3">
+      <circle cx="128" cy="336" r="17"/><circle cx="114" cy="351" r="5.4"/><circle cx="106" cy="357" r="3.3"/>
+    </g>
+    <path d="M128 345C125 341 117 337 119 331C121 326 126 327 128 331C131 326 136 327 137 331C139 337 132 341 128 345Z" fill="#ff536d"/>
+    <text x="262" y="410" text-anchor="end" class="secondary">Delivered</text>
+    <g stroke-width="1.3" stroke="#44454d" fill="none">
+      <rect x="64" y="511" width="207" height="36" rx="18"/>
+      <circle cx="41" cy="529" r="16" fill="#2d2f32"/>
+      <path d="M33 529h16m-8-8v16" stroke="#e1e1e4" stroke-width="2"/>
+    </g>
+    <text x="80" y="535" font-size="16" opacity=".52">iMessage</text>
+    <rect x="98" y="565" width="104" height="4" rx="2" fill="#fff"/>
+  </g>
+</svg>
