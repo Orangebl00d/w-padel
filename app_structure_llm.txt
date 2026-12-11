@@ -4,5 +4,7 @@ GitHub Pages https://orangebl00d.github.io/w-padel/
 Served from the root of main with no build step. No Railway, Supabase or environment variables.
 index.html contains fees, schedule, sponsor and league details. style.css defines the layout and mobile behavior. main.js manages the draft board, scoring demonstration, mobile menu, calendar download and email review dialog.
 No results or player details are stored. The browser prepares a draft in the visitor's email client. Calendar entries are tentative. The finals date is pending.
-The hero combines an AI-generated illustrative court photo (assets/court-volley.jpg) and a fictional, static team conversation (assets/team-chat.svg). Other assets include the existing Siux logo and sponsor court image. Anton is bundled with its license.
+The Why W Padel section describes planned first-season operations. Registration currently prepares an email request. Confirmation, lineup collection, updates, and online results are planned processes, not implemented features.
+The hero combines an AI-generated illustrative court photo (assets/panoramic-volley.jpg) and a fictional, static team conversation (assets/team-chat.svg). Other assets include the existing Siux logo and sponsor court image. Anton is bundled with its license.
+The scoring example counts all three doubles lines. Two line wins clinch the team match. Season ties on team match wins are broken by net lines won, then net games won. The example does not track season results.
 Build the portable version with python3 build.py. To preview, run python3 -m http.server 8368 --bind 127.0.0.1 --directory build.

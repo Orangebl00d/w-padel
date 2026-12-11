@@ -206,12 +206,45 @@ em{color:var(--lime)}
 .strip strong{font-size:clamp(17px,1.6vw,30px);letter-spacing:-.03em;line-height:1.18;font-weight:650;display:block}
 .kicker:before{height:14px;width:22px;background:repeating-linear-gradient(90deg,currentColor 0 5px,transparent 5px 8px);transform:skew(-23deg);margin-left:3px}
 h2{line-height:1.04;font-style:normal;letter-spacing:-.015em}
+.why{background:#e9eeff}
+.why-intro h2{max-width:11ch}
+.why-intro h2 em{color:var(--blue)}
+.why-intro>p{max-width:29ch;font-size:clamp(19px,1.55vw,27px);line-height:1.38;letter-spacing:-.025em}
+.why-calendar{display:inline-flex;align-items:center;gap:.55em;min-height:44px;color:var(--blue);font-weight:700;font-size:clamp(16px,1.15vw,20px);text-decoration:underline;text-underline-offset:4px;margin-top:1.4em}
+.why-calendar:hover{color:var(--ink)}
+.why-calendar svg{width:1.1em;height:1.1em}
+.why-intro small{margin-top:.45em}
+.why-plan{color:var(--blue);margin:0 0 14px}
+.why-list{list-style:none;padding:0;margin:0;border-top:1px solid #9caac9}
+.why-list li{display:grid;grid-template-columns:23px minmax(0,1fr);gap:14px;padding:clamp(17px,1.55vw,26px) 0;border-bottom:1px solid #9caac9}
+.why-list li>svg{width:23px;height:15px;color:var(--blue);margin-top:.3em}
+.why-list h3{font-size:clamp(19px,1.45vw,25px);line-height:1.22;text-wrap:balance}
+.why-list p{font-size:clamp(16px,1.14vw,20px);line-height:1.45;color:#303b52;margin-top:.35em;max-width:52ch;text-wrap:pretty}
+.why-list a{font-weight:650;text-decoration-thickness:1px;white-space:nowrap}
+.why-list a:hover{color:var(--blue)}
+@media(max-width:760px){
+ .why-intro h2{max-width:none}
+ .why-intro>p{max-width:32ch}
+ .why-calendar{margin-top:1em}
+ .why-list li{padding:16px 0}
+}
 .board,.scorer{border-radius:4px;box-shadow:6px 6px 0 #1b45ed}
 .board{background:#0a101d}
 #match{background:#101621;color:white}
 #match .kicker,.schedule .kicker{color:var(--lime)}
 #match .dek{color:#e1e5ef}
-#match .dek:last-child{margin-bottom:0}
+#match strong{color:white}
+.standings{border-top:1px solid #ffffff33;padding-top:1.35em}
+.standings .label,.standings li::marker{color:var(--lime)}
+#match .standings .dek{margin-bottom:.75em}
+.standings ol{list-style:decimal;padding-left:1.3em;font-size:clamp(15px,1.16vw,21px)}
+.standings li{padding-left:.3em;line-height:1.45}
+.standings li+li{margin-top:.45em}
+.standings strong{display:inline-block;min-width:8.4em}
+.standings span{display:inline-block;color:#c6cedf}
+@media(max-width:970px) and (min-width:761px),(max-width:480px){
+ .standings strong{display:block}
+}
 .scorer{align-self:center;background:#080c13;border:1px solid #3b4759;padding:clamp(25px,2.6vw,56px);box-shadow:none}
 .scorehead,.scoreline,.court{display:flex;align-items:center;justify-content:space-between}
 .scorehead{border-bottom:1px solid #ffffff33;padding-bottom:16px}
@@ -222,7 +255,7 @@ h2{line-height:1.04;font-style:normal;letter-spacing:-.015em}
 .scoreline span{flex:1}
 .scoreline span:last-of-type{text-align:right}
 #score{font:400 clamp(49px,5vw,92px)/1.1 var(--display);color:var(--lime);font-variant-numeric:tabular-nums}
-#why{text-align:center;color:#c6cedf;font-size:clamp(14px,1.07vw,19px);padding:18px 0 12px;min-height:4em}
+#why{text-align:center;color:#c6cedf;font-size:clamp(14px,1.07vw,19px);padding:18px 0 12px;min-height:calc(3em + 30px);text-wrap:balance;align-content:center}
 .court{display:grid;grid-template-columns:.88fr 1fr 1fr;gap:10px;margin-top:10px}
 .court span{font-weight:500}
 .court button{border:1px solid #424e61;color:#fff;font-size:clamp(15px,1.1vw,19px);font-weight:600;min-height:45px;border-radius:3px}
@@ -272,10 +305,10 @@ footer .wrap{border:0}
  .nav{height:68px}
  .logo{font-size:clamp(24px,5.8vw,32px)}
  .hero{display:block}
- .action{width:108%;height:72vw;left:0;top:0}
- .hero:after{background:linear-gradient(0deg,#04080e 0%,transparent 23%);height:72.3vw}
- .team-chat{left:23.3%;top:42vw;width:37.5vw;transform:translate(-50%,-50%) rotate(-4deg);box-shadow:0 2vw 4vw #01030ac4}
- .pitch{padding-top:84vw;padding-bottom:38px}
+ .action{width:100%;height:auto;left:0;top:0}
+ .hero:after{background:linear-gradient(0deg,#04080e 0%,transparent 23%);bottom:auto;aspect-ratio:3/2}
+ .team-chat{left:22%;top:40vw;width:36%;transform:translate(-50%,-50%) rotate(-4deg);box-shadow:0 2vw 4vw #01030ac4}
+ .pitch{padding-top:80vw;padding-bottom:38px}
  .cta .plain svg{display:block}
  h1{font-size:14vw;margin:.26em 0 .24em .05em}
  .pitch p{max-width:25em;font-size:clamp(17px,3.2vw,21px)}

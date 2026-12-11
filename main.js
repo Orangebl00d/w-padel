@@ -102,24 +102,29 @@ function calendarData(){
   });
   return [...lines,'END:VCALENDAR',''].join('\r\n');
 }
-$('#calendar').addEventListener('click',()=>{
+$$('[data-calendar]').forEach(button=>button.addEventListener('click',()=>{
   const link=document.createElement('a');
   link.href=URL.createObjectURL(new Blob([calendarData()],{type:'text/calendar;charset=utf-8'}));
   link.download=brandName.toLowerCase().replaceAll(' ','-')+'-austin-2027.ics';
   document.body.append(link);link.click();link.remove();
   setTimeout(()=>URL.revokeObjectURL(link.href),15000);
-});
+}));
 
 // Local scoring demonstration. Results never leave the browser.
 const winners = [null,null,null];
 function updateScore() {
   const us = winners.filter(x=>x==='us').length;
   const them = winners.filter(x=>x==='them').length;
-  const bonus = us>=2 ? 'us' : them>=2 ? 'them' : null;
-  $('#score').value = (us + Number(bonus==='us'))+' : '+(them + Number(bonus==='them'));
-  $('#why').textContent = bonus==='us' ? 'Your team gets the W and one bonus point.' :
-    bonus==='them' ? 'Rivals get the W and one bonus point.' :
-    (us+them ? 'First to two match wins gets a bonus point.' : 'Pick the winner of each match to see the points.');
+  $('#score').value = us+' : '+them;
+  const remaining = winners.indexOf(null);
+  let message = 'Pick the winner of each line to see the score.';
+  if (us >= 2 || them >= 2) {
+    message = us >= 2 ? 'Your team wins the match.' : 'Rivals win the match.';
+    if (remaining !== -1) message += ' Line '+(remaining+1)+' still counts for season tiebreakers.';
+  } else if (us + them) {
+    message = us === them ? 'Line '+(remaining+1)+' decides the team match.' : 'Win two lines to win the team match.';
+  }
+  $('#why').textContent = message;
   $$('.court button').forEach(b=>b.setAttribute('aria-pressed', winners[Number(b.dataset.match)-1]===b.dataset.side));
 }
 $$('.court button').forEach(b=>b.addEventListener('click',()=>{
