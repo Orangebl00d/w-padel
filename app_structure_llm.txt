@@ -1,0 +1,8 @@
+W Padel | Austin team padel league
+Repository https://github.com/Orangebl00d/w-padel
+GitHub Pages https://orangebl00d.github.io/w-padel/
+Served from the root of main with no build step. No Railway, Supabase or environment variables.
+index.html contains fees, schedule, sponsor and league details. style.css defines the layout and mobile behavior. main.js manages the draft board, scoring demonstration, mobile menu, calendar download and email review dialog.
+No results or player details are stored. The browser prepares a draft in the visitor's email client. Calendar entries are tentative. The finals date is pending.
+The hero is an AI-generated illustrative photo (assets/volley.jpg). Other assets include the existing Siux logo and sponsor court image. Anton is bundled with its license.
+Build the portable version with python3 build.py. To preview, run python3 -m http.server 8368 --bind 127.0.0.1 --directory build.

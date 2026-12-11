@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a10">
+<meta name="description" content="Austin’s six-team padel draft league. Sign up solo, meet your team on January 7 at Padel Society and play five Saturdays across Austin.">
+<title>W Padel | Austin Draft League</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23070a10'/%3E%3Cpath fill='%23d6ff29' d='M5 24H24L28 53L42 24H58L62 53L75 24H94L67 74H49L45 47L32 74H14Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+<svg width="0" height="0" class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="double" viewBox="0 0 90 56"><path fill="currentColor" d="M1 3H20L24 32L38 3H54L58 32L71 3H90L63 53H45L41 26L28 53H10Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4l8 8-8 8" stroke="currentColor" stroke-width="2.2" fill="none"/></symbol>
+<symbol id="chevron" viewBox="0 0 34 18"><path fill="currentColor" d="M7 0H13L6 18H0ZM17 0H23L16 18H10ZM27 0H33L26 18H20Z"/></symbol>
+</defs>
+</svg>
+<header>
+<div class="wrap nav">
+<div class="lockup">
+<a class="logo" href="#home" aria-label="W Padel home"><svg aria-hidden="true" viewBox="0 0 90 56"><use href="#double"/></svg><b>PADEL</b></a>
+<a href="https://siuxpadel.com/" class="sponsor" target="_blank" rel="noopener" aria-label="Siux, title sponsor"><img src="assets/siux.png" alt="Siux" width="100" height="32"></a>
+</div>
+<nav id="links" aria-label="Main"><a href="#format">The draft</a><a href="#match">Match day</a><a href="#season">Schedule</a><a href="#fees">Fees &amp; FAQ</a></nav>
+<div class="actions"><button class="btn compact" data-join="player">Join<span class="suffix">&nbsp;the list</span> <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+<button id="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button></div>
+</div>
+</header>
+<main>
+<section class="hero" aria-label="Austin team padel league">
+<img class="action" src="assets/volley.jpg" width="1921" height="819" alt="A padel player stretches for a forehand volley on a floodlit blue court." fetchpriority="high">
+<div class="pitch wrap">
+<div class="label intro"><svg aria-hidden="true"><use href="#chevron"/></svg>Austin Padel League <span>/</span> 2027</div>
+<h1>Sign up solo.<br><em>Play for the W.</em></h1>
+<p>Get drafted onto a team of six. Play five Saturdays across Austin, then chase the title in June.</p>
+<div class="cta"><button class="btn" data-join="player">Join the draft list <svg aria-hidden="true"><use href="#arrow"/></svg></button><a class="plain" href="#season">See the dates <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+</section>
+<div class="facts"><div class="wrap strip">
+<div><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="23" rx="2"/><path d="M3 13h26M10 3v6M22 3v6M10 19h4M18 19h4M10 24h4"/></svg><div><div class="label">Draft night</div><strong>Jan 7 · Padel Society</strong></div></div>
+<div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28v-7h5v7H4zm10 0V14h5v14h-5zm10 0V5h5v23h-5z"/></svg><div><div class="label">Playtomic level</div><strong>3.5 to 4.5</strong></div></div>
+<div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6H29V13a3 3 0 0 0 0 6v7H3v-7a3 3 0 0 0 0-6ZM20 6v3m0 5v4m0 5v3"/></svg><div><div class="label">Season fee</div><strong>$55 per player</strong></div></div>
+<div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6H29V26H3ZM16 6v20M8 6v20M24 6v20M8 16h16"/></svg><div><div class="label">Court time</div><strong>$15 or $30 per session</strong></div></div>
+</div></div>
+
+<section class="wrap section two" id="format">
+<div>
+<div class="label kicker">Draft night</div>
+<h2>36 players. <br>Six teams.</h2>
+<ol class="steps">
+<li><h3>Come on your own.</h3><p>Men and women play in the same league. Join the list with your Playtomic level. The commissioner and two captains review ratings before the draft.</p></li>
+<li><h3>Meet your team.</h3><p>On January 7 at Padel Society, six captains take turns drafting players. The order flips each round. All 36 players get a team.</p></li>
+<li><h3>Play the other five teams.</h3><p>Your captain sets the pairs before each round. Everyone who’s available gets on court. You’ll face each of the other teams once before finals.</p></li>
+</ol>
+</div>
+<div class="board">
+<div class="boardtop"><span>Draft board</span><div class="label">Pick order</div></div>
+<table aria-label="Snake draft. Choose a team to highlight its six picks."><thead><tr><th scope="col">Team</th></tr></thead><tbody></tbody></table>
+<p id="picks" aria-live="polite"></p>
+<p class="hint">Select a team number to follow its picks.</p>
+</div>
+</section>
+
+<section id="match"><div class="wrap section two">
+<div><div class="label kicker">Match day</div>
+<h2>Three pairs.<br>One team W.</h2>
+<p class="dek">Each pair plays one match. Win a match and earn a point. Win at least two of the three and your team gets a bonus point.</p>
+<p class="dek">All three matches start together when courts allow. Play two sets to six games with golden point. If you split sets, a 10-point tiebreak decides it.</p>
+</div>
+<div class="scorer"><div class="scorehead"><span class="label">Scoring example</span><button id="reset" class="plain">Reset</button></div>
+<div class="scoreline"><span>Your team</span><output aria-label="Points" id="score">0 : 0</output><span>Rivals</span></div>
+<p id="why" aria-live="polite">Pick the winner of each match to see the points.</p><div class="court" role="group" aria-label="Match 1 winner"><span>Match 1</span><button data-match="1" data-side="us" aria-pressed="false">Your team</button><button data-match="1" data-side="them" aria-pressed="false">Rivals</button></div><div class="court" role="group" aria-label="Match 2 winner"><span>Match 2</span><button data-match="2" data-side="us" aria-pressed="false">Your team</button><button data-match="2" data-side="them" aria-pressed="false">Rivals</button></div><div class="court" role="group" aria-label="Match 3 winner"><span>Match 3</span><button data-match="3" data-side="us" aria-pressed="false">Your team</button><button data-match="3" data-side="them" aria-pressed="false">Rivals</button></div>
+</div></div></section>
+<section class="schedule" id="season"><div class="wrap section two">
+<div><div class="label kicker">January to June 2027</div><h2>The schedule.</h2>
+<p class="dek">Five Saturdays at clubs around Austin, weather permitting. Match times and host clubs are still to come.</p>
+<button class="btn" id="calendar">Save the dates <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 3v12M6 10l6 6 6-6M3 16v5h18v-5"/></svg></button>
+<small>Six all-day calendar holds. Finals date to come.</small></div>
+<ol class="calendar">
+<li><time datetime="2027-01-07">Jan 07</time><div>Draft night<small>Padel Society</small></div><span>Thu</span></li>
+<li><time datetime="2027-01-23">Jan 23</time><div>Round 1</div><span>Sat</span></li>
+<li><time datetime="2027-02-20">Feb 20</time><div>Round 2</div><span>Sat</span></li>
+<li><time datetime="2027-03-06">Mar 06</time><div>Round 3</div><span>Sat</span></li>
+<li><time datetime="2027-04-17">Apr 17</time><div>Round 4</div><span>Sat</span></li>
+<li><time datetime="2027-05-15">May 15</time><div>Round 5</div><span>Sat</span></li>
+<li><time datetime="2027-06">June</time><div>Finals<small>All day, date to come</small></div><span>Sat</span></li>
+</ol>
+</div></section>
+<section class="wrap section two" id="fees">
+<div><div class="label kicker">Fees &amp; FAQ</div><h2>Season fees.</h2>
+<p class="dek">The $55 league fee covers draft night, finals day and new balls for every match. Pay the host club $15 or $30 each time you play.</p>
+<div class="total"><strong>$130 to $205</strong><span>League fee plus all five rounds</span></div>
+<p>Play every match you’re scheduled for and get $10 off next season. The league is run on a not-for-profit basis.</p>
+<button class="btn" data-join="player">Join the draft list <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</div>
+<div class="faq">
+<details open><summary>Who can play?</summary><p>Season one is for Austin players rated around 3.5 to 4.5 on Playtomic. Men and women are welcome. The league will also set a World Padel Rating cap. That number is still to come.</p></details>
+<details><summary>Can I be a captain?</summary><p>We’re looking for six captains to draft teams and set lineups. Each captain gets a Siux racket.</p><button class="plain" data-join="captain">Put my name down for captain</button></details>
+<details><summary>Can I just sub?</summary><p>Yes. If you can’t commit to five rounds, join the sub list. Subs pay the host club’s court fee only on days they play.</p><button class="plain" data-join="sub">Join the sub list</button></details>
+<details><summary>How do finals work?</summary><p>All six teams play in an all-day bracket on a Saturday in June. Seeds 3 through 6 play first. The top two seeds get a first-round bye.</p></details>
+</div>
+</section>
+
+<section class="sponsor-panel"><div class="wrap">
+<div class="partner"><div class="label">Season one title sponsor</div><a href="https://siuxpadel.com/" target="_blank" rel="noopener"><img src="assets/siux.png" alt="Siux" width="240" height="78"></a>
+<p>Siux is supplying match balls, league tees, rackets for all six captains and bags for the winners.</p></div>
+</div></section>
+<section class="wrap section closing"><div><div class="label kicker">From the commissioner</div>
+<blockquote>“I wanted a league where you don’t pick your team, so a Saturday turns into new partners and new rivals.”</blockquote>
+<p><b>Brooks Wiley</b> <span>Commissioner, <span data-name>W Padel</span></span></p></div>
+<button class="btn" data-join="player">Join the draft list <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</section>
+</main>
+<div class="chant"><div class="wrap"><svg aria-hidden="true" viewBox="0 0 90 56"><use href="#double"/></svg>W in the chat.<span>W on the court.</span></div></div>
+<footer><div class="wrap"><a class="logo" href="#home" aria-label="W Padel home"><svg aria-hidden="true" viewBox="0 0 90 56"><use href="#double"/></svg><b>PADEL</b></a><p>Want to host a round or sponsor the league? <a href="mailto:brookswiley@gmail.com?subject=W%20Padel%20partnership">Email Brooks</a></p><a href="#home">Back to top ↑</a></div></footer>
+
+<dialog aria-labelledby="join-title" id="join">
+<button class="close" aria-label="Close form" type="button">×</button>
+<div class="label kicker" data-name>W Padel</div>
+<h2 id="join-title">Get on the list.</h2>
+<form method="dialog" id="signup">
+<p>Fill this out to prepare an email to Brooks. You’ll review it before sending.</p>
+<label for="player">Your name</label><input id="player" name="player" required maxlength="80" autocomplete="name" pattern=".*\S.*">
+<div class="pair"><div><label for="club">Home club</label><input id="club" name="club" placeholder="Club or none" required maxlength="90" pattern=".*\S.*"></div>
+<div><label for="level">Playtomic level</label><input id="level" name="level" placeholder="e.g. 4.0" required maxlength="20" inputmode="decimal" pattern=".*\S.*"></div></div>
+<fieldset><legend>How do you want to play?</legend>
+<label><input type="radio" name="role" value="player" checked> Play the season</label>
+<label><input type="radio" name="role" value="captain"> Play and volunteer to captain</label>
+<label><input type="radio" name="role" value="sub"> Sub only</label>
+</fieldset>
+<button type="submit" class="btn">Review email <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</form>
+<div id="review" hidden><p>Send this email to <strong>brookswiley@gmail.com</strong> to request a spot. Nothing has been sent yet.</p><pre tabindex="0"></pre>
+<div class="ctarow"><a class="btn" id="draft" href="mailto:brookswiley@gmail.com">Open email app ↗</a><button class="plain" id="copy">Copy text</button></div><small id="status" aria-live="polite"></small>
+<button id="edit" class="plain">Edit details</button></div>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>
